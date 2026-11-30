@@ -15006,5 +15006,37 @@
     "apple_music_link": null,
     "first_seen": "2026-11-29",
     "last_checked": "2026-11-29"
+  },
+  "tri pham||interrelations": {
+    "artist": "Tri Pham",
+    "album": "Interrelations",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/interrelations-feat-adam-torres-jeff-brown-ej-brannan/6776400804?uo=4",
+    "first_seen": "2026-11-30",
+    "last_checked": "2026-11-30"
+  },
+  "jason moran||jason moran plays duke ellington": {
+    "artist": "Jason Moran",
+    "album": "Jason Moran Plays Duke Ellington",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-11-30",
+    "last_checked": "2026-11-30"
+  },
+  "down with the count swing orchestra||count down to christmas": {
+    "artist": "Down With The Count Swing Orchestra",
+    "album": "Count Down to Christmas",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/down-with-the-count/1169648543?uo=4",
+    "first_seen": "2026-11-30",
+    "last_checked": "2026-11-30"
+  },
+  "joanne shaw taylor||the trouble with love": {
+    "artist": "Joanne Shaw Taylor",
+    "album": "The Trouble With Love",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/the-trouble-with-love/1891357288?uo=4",
+    "first_seen": "2026-11-30",
+    "last_checked": "2026-11-30"
   }
 }
