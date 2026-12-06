@@ -15182,5 +15182,21 @@
     "apple_music_link": null,
     "first_seen": "2026-12-05",
     "last_checked": "2026-12-05"
+  },
+  "no name jazz fellas||no name jazz fellas": {
+    "artist": "No Name Jazz Fellas",
+    "album": "No Name Jazz Fellas",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/1868694755?uo=4",
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06"
+  },
+  "caroline davis / grey mcmurray / qasim naqvi||trappings of sleep": {
+    "artist": "Caroline Davis / Grey McMurray / Qasim Naqvi",
+    "album": "Trappings of Sleep",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/trappings-of-sleep/6810712134?uo=4",
+    "first_seen": "2026-12-06",
+    "last_checked": "2026-12-06"
   }
 }
