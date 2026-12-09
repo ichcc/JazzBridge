@@ -15254,5 +15254,29 @@
     "apple_music_link": "https://music.apple.com/us/album/plays-at-the-wrong-time/6782718953?uo=4",
     "first_seen": "2026-12-08",
     "last_checked": "2026-12-08"
+  },
+  "john coltrane and wilbur harden||the savoy recordings": {
+    "artist": "John Coltrane and Wilbur Harden",
+    "album": "The Savoy Recordings",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/the-savoy-recordings-remastered-2026/6810358806?uo=4",
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09"
+  },
+  "mathieu soucy||i can dream, can't i?": {
+    "artist": "Mathieu Soucy",
+    "album": "I Can Dream, Can't I?",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/i-can-dream-cant-i-feat-tom%C3%A1s-martinez/6820654179?uo=4",
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09"
+  },
+  "joyce moreno||never too soon": {
+    "artist": "Joyce Moreno",
+    "album": "Never Too Soon",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/never-too-soon/6799953352?uo=4",
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09"
   }
 }
