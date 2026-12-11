@@ -15278,5 +15278,29 @@
     "apple_music_link": "https://music.apple.com/us/album/never-too-soon/6799953352?uo=4",
     "first_seen": "2026-12-09",
     "last_checked": "2026-12-09"
+  },
+  "karin hammar fab 4||serenity now": {
+    "artist": "Karin Hammar Fab 4",
+    "album": "Serenity Now",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/serenity-now-feat-hildegunn-%C3%B8iseth-britta-virves/6809719641?uo=4",
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11"
+  },
+  "chris mccarthy||too late to quit": {
+    "artist": "Chris McCarthy",
+    "album": "Too Late To Quit",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/too-late-to-quit/1895408798?uo=4",
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11"
+  },
+  "rob dehlinger and his alpha rhythm kings||party time": {
+    "artist": "Rob Dehlinger and his Alpha Rhythm Kings",
+    "album": "Party Time",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-11",
+    "last_checked": "2026-12-11"
   }
 }
