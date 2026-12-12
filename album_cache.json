@@ -15302,5 +15302,29 @@
     "apple_music_link": null,
     "first_seen": "2026-12-11",
     "last_checked": "2026-12-11"
+  },
+  "mason razavi||even keel": {
+    "artist": "Mason Razavi",
+    "album": "Even Keel",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/even-keel/1790269246?uo=4",
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12"
+  },
+  "frank basile||formidable": {
+    "artist": "Frank Basile",
+    "album": "Formidable",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/formidable/6803239475?uo=4",
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12"
+  },
+  "casiopea||true blue": {
+    "artist": "Casiopea",
+    "album": "True Blue",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/true-blue/1831696749?uo=4",
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-12"
   }
 }
