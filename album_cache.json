@@ -15326,5 +15326,45 @@
     "apple_music_link": "https://music.apple.com/us/album/true-blue/1831696749?uo=4",
     "first_seen": "2026-12-12",
     "last_checked": "2026-12-12"
+  },
+  "editor’s note||fa-la-la-la-la new york": {
+    "artist": "Editor’s Note",
+    "album": "Fa-la-la-la-la New York",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/4-44/1440935729?uo=4",
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13"
+  },
+  "video||bill mays christmas gig, 2021": {
+    "artist": "Video",
+    "album": "Bill Mays Christmas Gig, 2021",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13"
+  },
+  "jelly roll morton||‘earliest recordings, 1923-’26’": {
+    "artist": "Jelly Roll Morton",
+    "album": "‘Earliest Recordings, 1923-’26’",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/new-orleans-joys-the-earliest-recordings-1923-1926/6833076465?uo=4",
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13"
+  },
+  "editor’s note||thoughts on two late michaels": {
+    "artist": "Editor’s Note",
+    "album": "Thoughts on Two Late Michaels",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13"
+  },
+  "video||sonny payne at the dorchester hotel, 1973": {
+    "artist": "Video",
+    "album": "Sonny Payne at the Dorchester Hotel, 1973",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-13",
+    "last_checked": "2026-12-13"
   }
 }
