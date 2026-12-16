@@ -15454,5 +15454,45 @@
     "apple_music_link": null,
     "first_seen": "2026-12-15",
     "last_checked": "2026-12-15"
+  },
+  "carlo muscat||that's about it": {
+    "artist": "Carlo Muscat",
+    "album": "That's About It",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16"
+  },
+  "kresten osgood||live in riga - aa m/house of jazz": {
+    "artist": "Kresten Osgood",
+    "album": "Live In Riga - Aa M/House Of Jazz",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16"
+  },
+  "simon cato spang-hanssen||seconds ago": {
+    "artist": "Simon Cato Spang-Hanssen",
+    "album": "Seconds Ago",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/bizarre-ballet-feat-klavs-hovman-ole-theill-simon-cato/1313404076?uo=4",
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16"
+  },
+  "carla olson||for pete's sake": {
+    "artist": "Carla Olson",
+    "album": "For Pete's Sake",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16"
+  },
+  "sheila jordan harvie s duo||the concert, volume 1": {
+    "artist": "Sheila Jordan Harvie S Duo",
+    "album": "The Concert, Volume 1",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-16",
+    "last_checked": "2026-12-16"
   }
 }
