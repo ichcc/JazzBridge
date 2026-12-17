@@ -15502,5 +15502,53 @@
     "apple_music_link": null,
     "first_seen": "2026-12-16",
     "last_checked": "2026-12-16"
+  },
+  "nitsan kolko||stories untold": {
+    "artist": "Nitsan Kolko",
+    "album": "Stories Untold",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/stories-untold/6808641183?uo=4",
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  "erb / reid||live at marmalade": {
+    "artist": "Erb / Reid",
+    "album": "Live at Marmalade",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  "vince guaraldi||a charlie brown christmas": {
+    "artist": "Vince Guaraldi",
+    "album": "A Charlie Brown Christmas",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526?uo=4",
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  "avishai darash||heart bop": {
+    "artist": "Avishai Darash",
+    "album": "Heart Bop",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  "tom cykman||brazilian standards, volume 1": {
+    "artist": "Tom Cykman",
+    "album": "Brazilian Standards, Volume 1",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
+  },
+  "signal meridian||signals in autumn": {
+    "artist": "Signal Meridian",
+    "album": "Signals In Autumn",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/signals-in-autumn/6802412351?uo=4",
+    "first_seen": "2026-12-17",
+    "last_checked": "2026-12-17"
   }
 }
