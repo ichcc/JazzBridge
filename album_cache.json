@@ -15550,5 +15550,21 @@
     "apple_music_link": "https://music.apple.com/us/album/signals-in-autumn/6802412351?uo=4",
     "first_seen": "2026-12-17",
     "last_checked": "2026-12-17"
+  },
+  "capp pierce juggernaut||big band power and precision [from the archives]": {
+    "artist": "Capp Pierce Juggernaut",
+    "album": "Big Band Power and Precision [From the Archives]",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/live-at-the-alley-cat-live-at-the-alley-cat-bistro/1634049054?uo=4",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18"
+  },
+  "carmell jones||remarkable and resilient": {
+    "artist": "Carmell Jones",
+    "album": "Remarkable and Resilient",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18"
   }
 }
