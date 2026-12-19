@@ -15566,5 +15566,45 @@
     "apple_music_link": null,
     "first_seen": "2026-12-18",
     "last_checked": "2026-12-18"
+  },
+  "zhitong xu||unfettered hope": {
+    "artist": "Zhitong Xu",
+    "album": "Unfettered Hope",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/x-shape-%E9%80%8D%E9%81%99%E7%9B%BC-unfettered-hope-feat-nils-kugelmann/6834774541?uo=4",
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19"
+  },
+  "fabian kallerdahl||the munkedal tapes": {
+    "artist": "Fabian Kallerdahl",
+    "album": "The Munkedal Tapes",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19"
+  },
+  "james brandon lewis||calling antonin": {
+    "artist": "James Brandon Lewis",
+    "album": "Calling Antonin",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/calling-anton%C3%ADn/6801569468?uo=4",
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19"
+  },
+  "joe chambers||double exposure": {
+    "artist": "Joe Chambers",
+    "album": "Double Exposure",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/mirrors/738343360?uo=4",
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19"
+  },
+  "hejira||the year of hejira": {
+    "artist": "Hejira",
+    "album": "The Year of Hejira",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-19",
+    "last_checked": "2026-12-19"
   }
 }
