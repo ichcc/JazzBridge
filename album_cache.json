@@ -15606,5 +15606,37 @@
     "apple_music_link": null,
     "first_seen": "2026-12-19",
     "last_checked": "2026-12-19"
+  },
+  "matthias schwengler||dark": {
+    "artist": "Matthias Schwengler",
+    "album": "Dark",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/dark-feat-laurent-derache-philipp-br%C3%A4mswig-reza-askari/6799065743?uo=4",
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20"
+  },
+  "william parker||waltz for gregory": {
+    "artist": "William Parker",
+    "album": "Waltz for Gregory",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/waltz-for-gregory/6809967719?uo=4",
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20"
+  },
+  "frank zappa||zoot allures 50th anniversary edition": {
+    "artist": "Frank Zappa",
+    "album": "Zoot Allures 50th Anniversary Edition",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/zoot-allures/6836038403?uo=4",
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20"
+  },
+  "esp jazz group||curious train of thoughts": {
+    "artist": "ESP Jazz Group",
+    "album": "Curious Train of Thoughts",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/curious-train-of-thoughts/6836273116?uo=4",
+    "first_seen": "2026-12-20",
+    "last_checked": "2026-12-20"
   }
 }
