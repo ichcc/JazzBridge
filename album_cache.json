@@ -15638,5 +15638,29 @@
     "apple_music_link": "https://music.apple.com/us/album/curious-train-of-thoughts/6836273116?uo=4",
     "first_seen": "2026-12-20",
     "last_checked": "2026-12-20"
+  },
+  "film||‘everybody digs bill evans,’ 2026": {
+    "artist": "Film",
+    "album": "‘Everybody Digs Bill Evans,’ 2026",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/everybody-digs-bill-evans-keepnews-collection/1440926168?uo=4",
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21"
+  },
+  "editor’s note||downshifting": {
+    "artist": "Editor’s Note",
+    "album": "Downshifting",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21"
+  },
+  "maynard ferguson||february 1954": {
+    "artist": "Maynard Ferguson",
+    "album": "February 1954",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-21",
+    "last_checked": "2026-12-21"
   }
 }
