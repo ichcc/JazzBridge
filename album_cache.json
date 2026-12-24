@@ -15710,5 +15710,53 @@
     "apple_music_link": "https://music.apple.com/us/album/greatest-hits-the-best-of-henry-mancini-remastered/298421377?uo=4",
     "first_seen": "2026-12-23",
     "last_checked": "2026-12-23"
+  },
+  "various artists||flying high for the holidays": {
+    "artist": "Various artists",
+    "album": "Flying High for the Holidays",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/flying-high-for-the-holidays/6806417451?uo=4",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
+  },
+  "tom cykman trio||brazilian standards, vol. 1": {
+    "artist": "Tom Cykman Trio",
+    "album": "Brazilian Standards, Vol. 1",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/iara-ferreira-trio-single/1658108954?uo=4",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
+  },
+  "allen lowe||i should have stayed dead": {
+    "artist": "Allen Lowe",
+    "album": "I Should Have Stayed Dead",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/i-should-have-stayed-dead/6810811478?uo=4",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
+  },
+  "roberto di gioia and tim lefebvre||natural environment": {
+    "artist": "Roberto Di Gioia and Tim Lefebvre",
+    "album": "Natural Environment",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/natural-environment/6812268558?uo=4",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
+  },
+  "lucian ban and elevation||rush": {
+    "artist": "Lucian Ban and Elevation",
+    "album": "Rush",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/rush/6809934005?uo=4",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
+  },
+  "joey keysade||orisun": {
+    "artist": "Joey Keysade",
+    "album": "Orisun",
+    "album_link": null,
+    "apple_music_link": null,
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24"
   }
 }
