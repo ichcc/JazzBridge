@@ -15862,5 +15862,29 @@
     "apple_music_link": "https://music.apple.com/us/album/the-newest-one/6824025723?uo=4",
     "first_seen": "2026-12-29",
     "last_checked": "2026-12-29"
+  },
+  "pat metheny||is this america?": {
+    "artist": "Pat Metheny",
+    "album": "Is This America?",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/america-the-beautiful-the-people-united-will-never/6772309667?uo=4",
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30"
+  },
+  "sex magick wizards||suola ja noaidi": {
+    "artist": "Sex Magick Wizards",
+    "album": "Suola Ja Noaidi",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/suola-ja-noaidi/6773912957?uo=4",
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30"
+  },
+  "satoko fujii orchestra nagoya||korekara": {
+    "artist": "Satoko Fujii Orchestra Nagoya",
+    "album": "Korekara",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/korekara/6799544287?uo=4",
+    "first_seen": "2026-12-30",
+    "last_checked": "2026-12-30"
   }
 }
