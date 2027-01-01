@@ -15910,5 +15910,29 @@
     "apple_music_link": "https://music.apple.com/us/album/summertime-ep/6807916739?uo=4",
     "first_seen": "2026-12-31",
     "last_checked": "2026-12-31"
+  },
+  "luis muñoz||árbol": {
+    "artist": "Luis Muñoz",
+    "album": "Árbol",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/%C3%A1rbol/6817081772?uo=4",
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01"
+  },
+  "natsuki tamura||the ancient sound": {
+    "artist": "Natsuki Tamura",
+    "album": "The Ancient Sound",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/the-ancient-sound/6840955136?uo=4",
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01"
+  },
+  "marta warelis||still life with lemons": {
+    "artist": "Marta Warelis",
+    "album": "Still Life with Lemons",
+    "album_link": null,
+    "apple_music_link": "https://music.apple.com/us/album/still-life-with-lemons/1882525947?uo=4",
+    "first_seen": "2027-01-01",
+    "last_checked": "2027-01-01"
   }
 }
